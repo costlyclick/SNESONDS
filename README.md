@@ -45,9 +45,13 @@ If you want to talk, I'm a regular on GBAtemp and the GBAtemp nds Discord.
 Credits:
 
 aml435 and Stripes for the SMAS splitting patches
+
 GbreezeSunset for Super Mario Bros. Remodeled
+
 superbusti for Tetris & Dr. Mario - Hard drop + Ghost Piece
+
 BMF54123 for the SMAS Brick Fix
+
 Arisotura for melonDS
 
 <img width="512" height="800" alt="image" src="https://github.com/user-attachments/assets/a6f2ce39-79c8-433d-a523-77fc31c29c44" />
