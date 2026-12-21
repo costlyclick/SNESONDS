@@ -1,3 +1,5 @@
+SNESONDS - SNES Recompilations for DS
+
 TLDR: This isn't an emulator. Your expectations are too high. It probably doesn't run the games you want.
 
 These are hand tuned SNES static recompilations for the DS. What this means, is unlike an emulator, each game is tweaked to run as well as it can on the OG DS. No lag, no frame skipping. My goal with each release is to share something as close as possible to what a retail released would have looked like.
